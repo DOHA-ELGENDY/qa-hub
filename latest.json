@@ -1,10 +1,14 @@
 {
-    "updated_at":  "2026-12-09T13:01:20.000Z",
-    "url":  "https://pentium-approx-privacy-poison.trycloudflare.com",
-    "history":  [
-                    {
-                        "at":  "2026-12-09T13:01:20.000Z",
-                        "url":  "https://pentium-approx-privacy-poison.trycloudflare.com"
-                    }
-                ]
+  "url": "https://elkheta-sales-qa-studio.vercel.app",
+  "updated_at": "2026-12-09T16:26:52.000Z",
+  "history": [
+    {
+      "url": "https://elkheta-sales-qa-studio.vercel.app",
+      "at": "2026-12-09T16:26:52.000Z"
+    },
+    {
+      "at": "2026-12-09T13:01:20.000Z",
+      "url": "https://pentium-approx-privacy-poison.trycloudflare.com"
+    }
+  ]
 }
